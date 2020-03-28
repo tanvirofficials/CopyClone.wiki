@@ -28,8 +28,7 @@ CopyClone::make()
 
 *_->This package only available in Resource Detail page._*
 
-
-
+image::https://flic.kr/p/2itHW7V[demo image]
 
 
 
