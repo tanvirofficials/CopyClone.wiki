@@ -46,7 +46,7 @@ CopyClone::make()
            .... include other metas .... , 
 
            'title' => 'Custom Title',  // by default 'title' => 'Confirmation' 
-           'body' => 'custom Body',   // by default 'body' => 'Are you sure ?' 
+           'body' => 'Custom Body',   // by default 'body' => 'Are you sure ?' 
            'confirm_button_text' => 'Custom Confirm Button' ,   // by default 'confirm_button_text' => 'Copy\Clone' 
            'cancle_button_text' => 'Custom Cancle Button'   // by default 'cancle_button_text'  => 'Cancle' 
     ]),
